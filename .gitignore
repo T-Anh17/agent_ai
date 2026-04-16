@@ -1,0 +1,15 @@
+# Loại bỏ file chứa mã nguồn bí mật
+.env
+
+# Loại bỏ các thư mục rác của Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Loại bỏ thư mục output nếu không cần thiết
+outputs/
+
+# Loại bỏ các file log hoặc môi trường ảo (nếu có)
+venv/
+.venv
+*.log
